@@ -1,0 +1,7 @@
+# depslib dependency file v1.0
+1760533000 source:d:\tmp\lab2\lbcode\main.cpp
+	<iostream>
+	<fstream>
+	<cstdlib>
+	<ctime>
+
